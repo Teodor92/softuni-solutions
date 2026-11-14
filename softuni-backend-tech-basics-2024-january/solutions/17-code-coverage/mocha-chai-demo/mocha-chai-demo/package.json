@@ -11,9 +11,9 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "chai": "^5.0.0",
-    "mocha": "^10.2.0",
-    "nyc": "^15.1.0"
+    "chai": "^5.3.3",
+    "mocha": "^12.0.3",
+    "nyc": "^18.0.0"
   },
   "nyc": {
     "reporter": [
@@ -27,5 +27,9 @@
     "exclude": [
       "test/**"
     ]
+  },
+  "overrides": {
+    "glob": "^14.0.2",
+    "minimatch": "^11.0.1"
   }
 }

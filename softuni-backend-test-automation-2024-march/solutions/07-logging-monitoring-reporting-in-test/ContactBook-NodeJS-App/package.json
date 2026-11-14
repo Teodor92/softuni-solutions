@@ -2,10 +2,10 @@
   "name": "ContactBook",
   "main": "index.js",
   "dependencies": {
-    "body-parser": "^1.19.0",
-    "express": "^4.17.1",
-    "prom-client": "^15.1.1",
-    "pug": "^2.0.4"
+    "body-parser": "^1.20.9",
+    "express": "^4.22.3",
+    "prom-client": "^15.1.3",
+    "pug": "^3.0.4"
   },
   "scripts": {
     "start": "node index.js"
